@@ -1,0 +1,6 @@
+dist
+node_modules
+.vscode
+.idea
+
+vsc-extension-quickstart.md
